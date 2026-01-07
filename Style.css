@@ -1,0 +1,13 @@
+h1{color:yellow;}
+body{background-color:blue;}
+p{color:white;}
+
+.food-image{width:400px;
+min-width:50;
+  height:400px;
+  min-height:50;
+  max-height:400;
+}
+ul li{background-color:white;}
+
+.container > p {background-color:black; color:white;}
